@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marky Cortezo | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#home">Marky Cortezo</a>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" type="button">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Welcome to My Portfolio Website!</h1>
+        <h2>Marky G. Cortezo</h2>
+        <p id="greeting">Hello! I am Marky Cortezo, an aspiring web developer.</p>
+        <p>I am an IT student who enjoys computer systems, networking, and automation. This site shows what I have learned so far.</p>
+        <a class="btn" href="#projects">View My Work</a>
+      </div>
+      <img class="profile" src="images/profile.svg" alt="Profile picture of Marky Cortezo">
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <h3>Personal Background</h3>
+        <p>I am Marky G. Cortezo from the Philippines. I am curious about how computers and networks work and I like learning by building things.</p>
+        <h3>Educational Background</h3>
+        <ol>
+          <li>Polytechnic University of the Philippines, Mabini College of Computer and Information Sciences (current)</li>
+          <li>TESDA National Certificate II in Computer Systems Servicing (2026)</li>
+        </ol>
+        <h3>Hobbies and Interests</h3>
+        <ul>
+          <li>Computer hardware and networking</li>
+          <li>Automation and integration tools</li>
+          <li>Learning new technologies</li>
+        </ul>
+        <h3>Goals and Ambitions</h3>
+        <p>I want to become a professional web developer and automation specialist, and to keep growing through certifications and real projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="two-col">
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <ul class="bars">
+            <li>HTML <div class="bar"><div style="width:80%">80%</div></div></li>
+            <li>CSS <div class="bar"><div style="width:70%">70%</div></div></li>
+            <li>JavaScript <div class="bar"><div style="width:50%">50%</div></div></li>
+            <li>Computer Networking <div class="bar"><div style="width:70%">70%</div></div></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Skills Summary</h3>
+          <table>
+            <thead><tr><th>Skill</th><th>Category</th><th>Level</th></tr></thead>
+            <tbody>
+              <tr><td>HTML, CSS</td><td>Web Development</td><td>Intermediate</td></tr>
+              <tr><td>JavaScript</td><td>Web Development</td><td>Beginner</td></tr>
+              <tr><td>Computer Systems Servicing</td><td>IT Support</td><td>NC II Certified</td></tr>
+              <tr><td>Workato Recipes</td><td>Automation</td><td>Foundations L1 and L2</td></tr>
+              <tr><td>Communication</td><td>Soft Skill</td><td>Good</td></tr>
+              <tr><td>Problem Solving</td><td>Soft Skill</td><td>Good</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects and Certificates</h2>
+      <div class="gallery">
+        <figure>
+          <img src="images/workato-1.svg" alt="Workato Foundations Level 1 certificate">
+          <figcaption>Workato Foundations Level 1 (Nov 3, 2026)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/workato-2.svg" alt="Workato Foundations Level 2 certificate">
+          <figcaption>Workato Foundations Level 2 (Dec 1, 2026)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/cisco.svg" alt="Cisco Networking Basics certificate">
+          <figcaption>Networking Basics, Cisco Networking Academy (Jan 31, 2026)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/tesda.svg" alt="TESDA NC II Computer Systems Servicing certificate">
+          <figcaption>TESDA NC II, Computer Systems Servicing (Feb 13, 2026)</figcaption>
+        </figure>
+      </div>
+      <p class="center">Learn more: <a href="https://academy.workato.com" target="_blank" rel="noopener">Workato Academy</a> |
+        <a href="https://www.netacad.com" target="_blank" rel="noopener">Cisco Networking Academy</a></p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" class="card">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Marky G. Cortezo. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
