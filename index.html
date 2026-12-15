@@ -7,66 +7,80 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a class="logo" href="#home">Marky Cortezo</a>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button id="theme-toggle" type="button">Dark Mode</button>
-    </nav>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a href="#home" class="tag">marky cortezo<br><span>aspiring web developer</span></a>
+    <p class="mono" id="greeting"></p>
   </header>
+
+  <!-- Floating navigation dock -->
+  <nav class="dock" aria-label="Main navigation">
+    <a class="dock-logo" href="#home" title="Back to top">M.</a>
+    <ul>
+      <li><a href="#home" data-link="home">Home</a></li>
+      <li><a href="#about" data-link="about">About</a></li>
+      <li><a href="#skills" data-link="skills">Skills</a></li>
+      <li><a href="#projects" data-link="projects">Projects</a></li>
+    </ul>
+    <a class="dock-cta" href="#contact" data-link="contact">Contact</a>
+  </nav>
 
   <main>
     <section id="home" class="hero">
-      <div class="hero-text">
-        <h1>Welcome to My Portfolio Website!</h1>
-        <h2>Marky G. Cortezo</h2>
-        <p id="greeting">Hello! I am Marky Cortezo, an aspiring web developer.</p>
-        <p>I am an IT student who enjoys computer systems, networking, and automation. This site shows what I have learned so far.</p>
-        <a class="btn" href="#projects">View My Work</a>
-      </div>
+      <p class="mono float f1">Welcome to my portfolio website!</p>
+      <p class="mono float f2">IT student<br>networks + automation</p>
+      <p class="mono float f3">learning by<br>building things</p>
       <img class="profile" src="images/profile.svg" alt="Profile picture of Marky Cortezo">
+      <h1>Marky<br>Cortezo</h1>
+      <p class="lead">Hello! I am Marky G. Cortezo, an aspiring web developer. I build simple, clear things and I am learning more every day.</p>
+      <a class="btn" href="#projects">See my work &darr;</a>
     </section>
 
     <section id="about">
-      <h2>About Me</h2>
-      <div class="card">
-        <h3>Personal Background</h3>
-        <p>I am Marky G. Cortezo from the Philippines. I am curious about how computers and networks work and I like learning by building things.</p>
-        <h3>Educational Background</h3>
-        <ol>
-          <li>Polytechnic University of the Philippines, Mabini College of Computer and Information Sciences (current)</li>
-          <li>TESDA National Certificate II in Computer Systems Servicing (2026)</li>
-        </ol>
-        <h3>Hobbies and Interests</h3>
-        <ul>
-          <li>Computer hardware and networking</li>
-          <li>Automation and integration tools</li>
-          <li>Learning new technologies</li>
-        </ul>
-        <h3>Goals and Ambitions</h3>
-        <p>I want to become a professional web developer and automation specialist, and to keep growing through certifications and real projects.</p>
+      <p class="label mono">01 / about me</p>
+      <h2>Curious about how computers and networks work.</h2>
+      <div class="grid">
+        <div class="panel">
+          <h3>Personal Background</h3>
+          <p>I am Marky G. Cortezo from the Philippines. I like learning by building things.</p>
+        </div>
+        <div class="panel">
+          <h3>Educational Background</h3>
+          <ol>
+            <li>Polytechnic University of the Philippines, Mabini College of Computer and Information Sciences (current)</li>
+            <li>TESDA National Certificate II in Computer Systems Servicing (2026)</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Hobbies and Interests</h3>
+          <ul>
+            <li>Computer hardware and networking</li>
+            <li>Automation and integration tools</li>
+            <li>Learning new technologies</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Goals and Ambitions</h3>
+          <p>I want to become a professional web developer and automation specialist, and keep growing through certifications and real projects.</p>
+        </div>
       </div>
     </section>
 
     <section id="skills">
-      <h2>Skills</h2>
-      <div class="two-col">
-        <div class="card">
+      <p class="label mono">02 / skills</p>
+      <h2>What I can do.</h2>
+      <div class="grid">
+        <div class="panel">
           <h3>Technical Skills</h3>
           <ul class="bars">
-            <li>HTML <div class="bar"><div style="width:80%">80%</div></div></li>
-            <li>CSS <div class="bar"><div style="width:70%">70%</div></div></li>
-            <li>JavaScript <div class="bar"><div style="width:50%">50%</div></div></li>
-            <li>Computer Networking <div class="bar"><div style="width:70%">70%</div></div></li>
+            <li><span>HTML</span><div class="bar"><div style="width:80%"></div></div></li>
+            <li><span>CSS</span><div class="bar"><div style="width:70%"></div></div></li>
+            <li><span>JavaScript</span><div class="bar"><div style="width:50%"></div></div></li>
+            <li><span>Computer Networking</span><div class="bar"><div style="width:70%"></div></div></li>
           </ul>
         </div>
-        <div class="card">
+        <div class="panel">
           <h3>Skills Summary</h3>
           <table>
             <thead><tr><th>Skill</th><th>Category</th><th>Level</th></tr></thead>
@@ -84,45 +98,48 @@
     </section>
 
     <section id="projects">
-      <h2>Projects and Certificates</h2>
+      <p class="label mono">03 / projects and certificates</p>
+      <h2>Things I have completed.</h2>
       <div class="gallery">
         <figure>
           <img src="images/workato-1.svg" alt="Workato Foundations Level 1 certificate">
-          <figcaption>Workato Foundations Level 1 (Nov 3, 2026)</figcaption>
+          <figcaption>Workato Foundations Level 1 <span>Nov 3, 2026</span></figcaption>
         </figure>
         <figure>
           <img src="images/workato-2.svg" alt="Workato Foundations Level 2 certificate">
-          <figcaption>Workato Foundations Level 2 (Dec 1, 2026)</figcaption>
+          <figcaption>Workato Foundations Level 2 <span>Dec 1, 2026</span></figcaption>
         </figure>
         <figure>
           <img src="images/cisco.svg" alt="Cisco Networking Basics certificate">
-          <figcaption>Networking Basics, Cisco Networking Academy (Jan 31, 2026)</figcaption>
+          <figcaption>Networking Basics, Cisco Networking Academy <span>Jan 31, 2026</span></figcaption>
         </figure>
         <figure>
           <img src="images/tesda.svg" alt="TESDA NC II Computer Systems Servicing certificate">
-          <figcaption>TESDA NC II, Computer Systems Servicing (Feb 13, 2026)</figcaption>
+          <figcaption>TESDA NC II, Computer Systems Servicing <span>Feb 13, 2026</span></figcaption>
         </figure>
       </div>
-      <p class="center">Learn more: <a href="https://academy.workato.com" target="_blank" rel="noopener">Workato Academy</a> |
+      <p class="links mono">Learn more:
+        <a href="https://academy.workato.com" target="_blank" rel="noopener">Workato Academy</a> /
         <a href="https://www.netacad.com" target="_blank" rel="noopener">Cisco Networking Academy</a></p>
     </section>
 
     <section id="contact">
-      <h2>Contact Me</h2>
-      <form id="contact-form" class="card">
+      <p class="label mono">04 / contact</p>
+      <h2>Let's talk.</h2>
+      <form id="contact-form" class="panel">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" required>
         <label for="email">Email Address</label>
         <input type="email" id="email" name="email" required>
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="5" required></textarea>
-        <button type="submit" class="btn">Submit</button>
+        <button type="submit" class="btn solid">Submit</button>
       </form>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Marky G. Cortezo. All rights reserved.</p>
+    <p class="mono">&copy; 2026 Marky G. Cortezo</p>
   </footer>
   <script src="js/script.js"></script>
 </body>
