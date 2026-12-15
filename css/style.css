@@ -30,7 +30,7 @@ table{width:100%;border-collapse:collapse}
 th,td{border:1px solid var(--border);padding:8px 10px;text-align:left}
 th{background:var(--primary);color:var(--bg)}
 tbody tr:hover{background:rgba(56,178,172,.2)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 figure{margin:0;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px;text-align:center;transition:transform .2s}
 figure:hover{transform:scale(1.03)}
 figure img{width:100%;height:auto;border-radius:5px;display:block}
